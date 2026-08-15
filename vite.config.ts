@@ -5,8 +5,9 @@ import tailwindcss from '@tailwindcss/vite'
 export default defineConfig({
   plugins: [
     svelte(),
-    tailwindcss()
+    tailwindcss(),
   ],
+  base: '/KatalogPPOB/',
   server: {
     host: '127.0.0.1',
     port: 5173,
